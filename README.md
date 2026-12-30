@@ -15,10 +15,12 @@
   &nbsp;·&nbsp; <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
 </p>
 
-RUWA se conecta sola a tu cliente de League of Legends y te acompaña en toda la partida: en el draft, en cada compra y al revisar qué pasó. Sus consejos salen de **más de 500.000 partidas** del parche actual y cambian con tus campeones, tu rival y los dos equipos.
+**RUWA nació como algo para mi grupo de amigos**, para elegir mejor, comprar mejor y entender qué pasó en cada partida. Sigue siendo eso: un proyecto privado, pequeño y no comercial.
+
+Se conecta sola a tu cliente de League of Legends y te acompaña en toda la partida: en el draft, en cada compra y al revisar qué pasó. Sus consejos salen de **más de 500.000 partidas** del parche actual y cambian con tus campeones, tu rival y los dos equipos.
 
 > [!IMPORTANT]
-> **RUWA es un proyecto privado y no comercial, hecho para un grupo pequeño de amigos.** No se vende ni lleva anuncios, y no está abierta al público: sin una licencia personal, la app no funciona.
+> **Hace falta una licencia personal: sin ella, la app no funciona.** Las doy yo, una por una, y son pocas. RUWA no se vende ni lleva anuncios.
 
 > [!NOTE]
 > **Aquí solo se publican los instaladores.** El código fuente de RUWA vive en otro repositorio, que es privado. Los archivos «Source code» que GitHub añade a cada versión solo contienen esta página.
@@ -60,14 +62,16 @@ RUWA se conecta sola a tu cliente de League of Legends y te acompaña en toda la
 
 ## Acceso y licencias
 
-RUWA es para mi grupo de amigos. Las licencias son **gratuitas, limitadas y personales**: las doy yo, una por una, para saber quién la usa y mantener el grupo pequeño.
+Las licencias son **gratuitas, limitadas y personales**: las doy yo, una por una, para saber quién usa RUWA y mantener el grupo pequeño.
 
 Si ya tienes la tuya:
 
 1. [Descarga la última versión](https://github.com/josemsalcedoq/ruwa-lol-releases/releases/latest): el archivo que termina en `x64-setup.exe`.
 2. Abre RUWA, pega tu clave y pulsa **Activar**.
 
-Si eres del grupo y te falta la clave, o tienes un problema con ella, escríbeme por Discord: **`josh_sq`**.
+**¿Eres del grupo?** Si te falta la clave, o tienes un problema con ella, escríbeme por Discord: **`josh_sq`**.
+
+**¿No nos conocemos y aun así te animas a probarla?** Escríbeme también a **`josh_sq`**, preséntate y cuéntame qué juegas. Si queda sitio, te doy una clave. El grupo es pequeño a propósito, así que no siempre podré decir que sí.
 
 Cada clave activa **una sola PC** y ahí se gasta, así que actívala en la que juegas.
 
@@ -76,7 +80,7 @@ Cada clave activa **una sola PC** y ahí se gasta, así que actívala en la que 
 <details>
 <summary><b>¿Puede usarla cualquiera?</b></summary>
 <br>
-No. Es un proyecto privado para un grupo pequeño. Esta página es visible para que quienes tienen licencia puedan descargar RUWA y recibir sus actualizaciones.
+No sin una licencia. Es un proyecto privado para un grupo pequeño: si no nos conocemos, puedes escribirme, pero las plazas son limitadas. Esta página es visible para que quienes tienen licencia puedan descargar RUWA y recibir sus actualizaciones.
 </details>
 
 <details>

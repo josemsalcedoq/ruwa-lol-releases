@@ -20,7 +20,7 @@
 Se conecta sola a tu cliente de League of Legends y te acompaña en toda la partida: en el draft, en cada compra y al revisar qué pasó. Sus consejos salen de **más de 500.000 partidas** del parche actual y cambian con tus campeones, tu rival y los dos equipos.
 
 > [!IMPORTANT]
-> **Hace falta una licencia personal: sin ella, la app no funciona.** Las doy yo, una por una, y son pocas. RUWA no se vende ni lleva anuncios.
+> **Hace falta una licencia personal: sin ella, la app no funciona.** Las doy yo, una por una. **RUWA está limitada a un máximo de 100 usuarios**, no se vende y no lleva anuncios.
 
 > [!NOTE]
 > **Aquí solo se publican los instaladores.** El código fuente de RUWA vive en otro repositorio, que es privado. Los archivos «Source code» que GitHub añade a cada versión solo contienen esta página.
@@ -62,7 +62,7 @@ Se conecta sola a tu cliente de League of Legends y te acompaña en toda la part
 
 ## Acceso y licencias
 
-Las licencias son **gratuitas, limitadas y personales**: las doy yo, una por una, para saber quién usa RUWA y mantener el grupo pequeño.
+Las licencias son **gratuitas, limitadas y personales**: las doy yo, una por una, para saber quién usa RUWA y mantener el grupo pequeño. **El máximo es de 100 usuarios en total.**
 
 Si ya tienes la tuya:
 
@@ -71,7 +71,7 @@ Si ya tienes la tuya:
 
 **¿Eres del grupo?** Si te falta la clave, o tienes un problema con ella, escríbeme por Discord: **`josh_sq`**.
 
-**¿No nos conocemos y aun así te animas a probarla?** Escríbeme también a **`josh_sq`**, preséntate y cuéntame qué juegas. Si queda sitio, te doy una clave. El grupo es pequeño a propósito, así que no siempre podré decir que sí.
+**¿No nos conocemos y aun así te animas a probarla?** Escríbeme también a **`josh_sq`**, preséntate y cuéntame qué juegas. Si queda sitio dentro de los 100, te doy una clave. El grupo es pequeño a propósito, así que no siempre podré decir que sí.
 
 Cada clave activa **una sola PC** y ahí se gasta, así que actívala en la que juegas.
 
@@ -80,7 +80,7 @@ Cada clave activa **una sola PC** y ahí se gasta, así que actívala en la que 
 <details>
 <summary><b>¿Puede usarla cualquiera?</b></summary>
 <br>
-No sin una licencia. Es un proyecto privado para un grupo pequeño: si no nos conocemos, puedes escribirme, pero las plazas son limitadas. Esta página es visible para que quienes tienen licencia puedan descargar RUWA y recibir sus actualizaciones.
+No sin una licencia. Es un proyecto privado para un grupo pequeño: si no nos conocemos, puedes escribirme, pero hay un máximo de 100 usuarios. Esta página es visible para que quienes tienen licencia puedan descargar RUWA y recibir sus actualizaciones.
 </details>
 
 <details>

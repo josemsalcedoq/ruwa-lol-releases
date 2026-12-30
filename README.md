@@ -5,17 +5,20 @@
 <p align="center">
   <a href="https://github.com/josemsalcedoq/ruwa-lol-releases/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/josemsalcedoq/ruwa-lol-releases?style=flat-square&label=versi%C3%B3n&color=dfa853&labelColor=171a26"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20y%2011-f3eee5?style=flat-square&labelColor=171a26">
-  <img alt="Licencia gratis" src="https://img.shields.io/badge/licencia-gratis-2f8c6e?style=flat-square&labelColor=171a26">
+  <img alt="Proyecto privado, no comercial" src="https://img.shields.io/badge/proyecto-privado%20%C2%B7%20no%20comercial-2f8c6e?style=flat-square&labelColor=171a26">
   <img alt="Discord: josh_sq" src="https://img.shields.io/badge/Discord-josh__sq-c8234a?style=flat-square&logo=discord&logoColor=white&labelColor=171a26">
 </p>
 
 <p align="center">
   <b><a href="https://github.com/josemsalcedoq/ruwa-lol-releases/releases/latest">Descargar RUWA</a></b>
-  &nbsp;·&nbsp; <a href="#consigue-tu-licencia">Conseguir licencia</a>
+  &nbsp;·&nbsp; <a href="#acceso-y-licencias">Acceso y licencias</a>
   &nbsp;·&nbsp; <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
 </p>
 
 RUWA se conecta sola a tu cliente de League of Legends y te acompaña en toda la partida: en el draft, en cada compra y al revisar qué pasó. Sus consejos salen de **más de 500.000 partidas** del parche actual y cambian con tus campeones, tu rival y los dos equipos.
+
+> [!IMPORTANT]
+> **RUWA es un proyecto privado y no comercial, hecho para un grupo pequeño de amigos.** No se vende ni lleva anuncios, y no está abierta al público: sin una licencia personal, la app no funciona.
 
 > [!NOTE]
 > **Aquí solo se publican los instaladores.** El código fuente de RUWA vive en otro repositorio, que es privado. Los archivos «Source code» que GitHub añade a cada versión solo contienen esta página.
@@ -55,19 +58,26 @@ RUWA se conecta sola a tu cliente de League of Legends y te acompaña en toda la
 | **Discord** | Tu campeón y el tiempo de partida en tu perfil; se apaga cuando quieras |
 | **Siempre al día** | Se actualiza sola, nunca en plena partida |
 
-## Consigue tu licencia
+## Acceso y licencias
 
-RUWA es **gratis**, pero cada copia necesita una licencia.
+RUWA es para mi grupo de amigos. Las licencias son **gratuitas, limitadas y personales**: las doy yo, una por una, para saber quién la usa y mantener el grupo pequeño.
 
-1. Escríbele a **`josh_sq`** por Discord y pídela.
-2. [Descarga la última versión](https://github.com/josemsalcedoq/ruwa-lol-releases/releases/latest): el archivo que termina en `x64-setup.exe`.
-3. Abre RUWA, pega tu clave y pulsa **Activar**.
+Si ya tienes la tuya:
 
-<img src="img/licencia.jpg" alt="Pantalla para activar la licencia: una clave, una PC" width="100%">
+1. [Descarga la última versión](https://github.com/josemsalcedoq/ruwa-lol-releases/releases/latest): el archivo que termina en `x64-setup.exe`.
+2. Abre RUWA, pega tu clave y pulsa **Activar**.
+
+Si eres del grupo y te falta la clave, o tienes un problema con ella, escríbeme por Discord: **`josh_sq`**.
 
 Cada clave activa **una sola PC** y ahí se gasta, así que actívala en la que juegas.
 
 ## Preguntas frecuentes
+
+<details>
+<summary><b>¿Puede usarla cualquiera?</b></summary>
+<br>
+No. Es un proyecto privado para un grupo pequeño. Esta página es visible para que quienes tienen licencia puedan descargar RUWA y recibir sus actualizaciones.
+</details>
 
 <details>
 <summary><b>Windows dice que no reconoce la app</b></summary>
